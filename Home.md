@@ -4,34 +4,12 @@ A generic MongoDb repository.
 
 Example usage:
 
-`using MongoDb.GenericRepository.Database;`
-`using MongoDb.GenericRepository.Repository;`
-`using MongoDb.GenericRepository.Settings;`
-`using MongoDB.Bson;`
+A generic MongoDb repository.
 
-`namespace MongoDb.GenericRepository`
-`{`
-    `class Program`
-    `{`
-        `static void Main(string[] args)`
-        `{`
-            `var settings = new DatabaseSettings`
-            `{`
-                `ConnectionString = "mongodb://localhost",`
-                `DatabaseName = "people",`
-                `CollectionName = "person",`
-                `TypeNameAsCollectionName = false`
-            `};`
-            `var connection = new DatabaseConnection<Person>(settings);`
-            `var repository = new MongoRepository<Person>(connection);`
+Example usage:
 
-            `repository.Add(new Person {	Name = "Test" });`
-        `}`
+using MongoDb.GenericRepository.Database;
+using MongoDb.GenericRepository.Repository;
+using MongoDb.GenericRepository.Settings;
+using MongoDB.Bson;
 
-        `class Person`
-        `{`
-            `public ObjectId Id { get; set; }`
-            `public string Name { get; set; }`
-        `}`
-    `}`
-`}`
