@@ -9,6 +9,9 @@ A generic MongoDb repository.
 Example usage:
 
 using MongoDb.GenericRepository.Database;
+
+***
+
 using MongoDb.GenericRepository.Repository;
 using MongoDb.GenericRepository.Settings;
 using MongoDB.Bson;
